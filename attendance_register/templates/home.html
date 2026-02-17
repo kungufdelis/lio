@@ -1,13 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Home</title>
-    <link rel="stylesheet" href="../../static/assets/styles/main.css">
-</head>
-<body>
+{% extends 'base.html' %}
+{% block title %}
+   Home
+{% endblock %}
+
+{% block content %}
 <h2>WELCOME HOME</h2>
 <h3></h3>
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63680.09568024945!2d39.57954089117302!3d-4.019170391184971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1840728e1f19bd69%3A0xd66b8fbfb408ce18!2sChangamwe%2C%20Mombasa!5e0!3m2!1ssw!2ske!4v1770985728881!5m2!1ssw!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-</body>
-</html>
+<div class="container">
+        <div class="row">
+            <div class="col-md-6 col-sm-6 col-6 ">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7977.727732888378!2d36.77695329051865!3d-1.2532773949391356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f177dfc3b4183%3A0x841be8857dbf7bf4!2sSpring%20Valley%20Estate%2C%20Nairobi!5e0!3m2!1ssw!2ske!4v1771234379194!5m2!1ssw!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class=" col-md-6 col-sm-6 col-6  ">
+                 <form action="/action_page.php">
+                    <div class="mb-3 mt-3">
+                      <label class="form-label">Name:</label>
+                      <input type="email" class="form-control"  placeholder="Enter name" name="email">
+                   </div>
+                   <div class="mb-3 mt-3">
+                      <label for="email" class="form-label">Email:</label>
+                      <input type="email" class="form-control"  placeholder="Enter email" name="email">
+                   </div>
+                   <div class="mb-3">
+                       <label  class="form-label">Description:</label>
+                       <input type="password" class="form-control"  placeholder="Description" name="pswd">
+                   </div>
+
+                    <br><br><br><br>
+                   <button type="submit" class="btn btn-success">Submit</button>
+             </form>
+
+            </div>
+        </div>
+   </div>
+{% endblock %}
+

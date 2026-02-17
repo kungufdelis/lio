@@ -1,11 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Event_list</title>
-     <link rel="stylesheet" href="../../static/assets/styles/main.css">
-</head>
-<body>
+{% extends 'base.html' %}
+{% block title %}
+   Event_list
+{% endblock %}
+
+{% block content %}
+
+
 <table>
     <thead>
       <tr>
@@ -48,5 +48,7 @@
       </tr>
     </tbody>
   </table>
-</body>
-</html>
+<div class="button">
+<button>BACK</button>
+  </div>
+{% endblock %}
